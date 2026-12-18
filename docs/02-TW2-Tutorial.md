@@ -346,6 +346,62 @@ Your tutor will have
 
 
 
+
+
+## A research question proposal {#ResearchQuestionProposal}
+
+Let's start thinking about your Project (Task\ 2) RQ.
+Make sure you read the *Ethics and Risk Requirements*, and the *Compulsory Requirements* for Task\ 2, on Canvas.
+
+
+* What is an _accessible and practical **Population**_ for your project's RQ?
+\answerbox{2}
+
+* What is an _practical **Outcome**_ for your group's RQ?
+\answerbox{1}
+
+
+* What are the **individuals** (units of analysis) in your RQ?
+\answerbox{1}
+
+
+* What is the **Comparison** in your RQ?
+\answerbox{2}
+
+  * Explain: is your comparison a one- or two-tailed comparison?
+    **Why** did you word the RQ this way?
+\answerbox{2}
+  * Explain: is your comparison **between-** or **within** individuals?
+    Explain.
+\answerbox{2}
+
+
+* Does your RQ have an **Intervention**?
+  Explain.
+\answerbox{2}
+
+* Does this RQ meet all the **Ethical and Risk Requirements** for a project RQ? 
+\answerbox{1}
+
+* Does this RQ meet all the **Compulsory Requirements** for a project RQ?  
+
+  * [ ] This idea meets all ethical requirements. 
+  * [ ] Our RQ is a *relational* RQ. 
+  * [ ] Our RQ has a *decision-making* RQ. 
+  * [ ] Our RQ has a *between-individuals* comparison. 
+  * [ ] Our RQ has one response variable, that is either: 
+    - a qualitative variable (with exactly two levels); or 
+    - a quantitative variable. 
+  * [ ] Our RQ has one qualitative explanatory variable with exactly two levels. 
+  * [ ] Our project is small, cheap, simple, quick and feasible. 
+  * [ ] Our group will collect our own data (for Task 2B) based on this plan.
+  * [ ] We expect to be able to have at least 50 units of analysis. 
+  * [ ] We will not use a questionnaire. 
+    (One or two simple questions are fine, as per Project Proposal Guidelines.) 
+ 
+ 
+ 
+ 
 ## Study design features {#StudyFeatures}
 
 

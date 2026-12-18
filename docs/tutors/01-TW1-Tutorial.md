@@ -99,7 +99,7 @@ Consider this RQ (based on @data:jaworowska2012:determination):
 :::
 
 
-
+<!--
 ## Research process {#ResearchProcess}
 
 <iframe src="https://usc.h5p.com/content/1291014841891101839/embed" width="1088" height="637" frameborder="0" allowfullscreen="allowfullscreen" allow="geolocation *; microphone *; camera *; midi *; encrypted-media *"></iframe><script src="https://usc.h5p.com/js/h5p-resizer.js" charset="UTF-8"></script>
@@ -117,7 +117,7 @@ Organise the steps of the research process (Fig. \@ref(fig:SixStepsToOrder)) int
 \caption{The six basic steps in research: what is the usual order in which they are  used?}(\#fig:SixStepsToOrder)
 \end{figure}
 
-
+-->
 
 
 ## Forming RQs {#FormingRQs}
